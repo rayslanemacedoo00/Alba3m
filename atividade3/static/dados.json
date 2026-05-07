@@ -1,0 +1,23 @@
+[
+    {
+    "nome": "Rafaella",
+    "nota": 3,
+    "comentario": "Atendimento legal!"
+  }, {
+    "nome": "Joana",
+    "nota": 4,
+    "comentario": "Gostei bastante!"
+  }, {
+    "nome": "Leandra",
+    "nota": 3,
+    "comentario": "Valeu a pena."
+  }, {
+    "nome": "Ray",
+    "nota": 1,
+    "comentario": "odiei."
+  }, {
+    "nome": "Viana",
+    "nota": 5,
+    "comentario": "Muito satisfeito!"
+  }
+]

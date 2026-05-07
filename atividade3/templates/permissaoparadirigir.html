@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>    
+    <title>Permissão para dirigir</title>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <h2>Verificar permissão para dirigir</h2>
+    <form action="/verificarpermissao" method="get">
+    <!-- action: para qual rota os dados serão enviados -->
+    <!-- method=get: dados vão na URL (ex.: ?idade=19) -->
+      <label for="idade">Informe sua idade:</label>
+      <input type="text" id="idade" name="idade" required>
+      <!-- name="idade": nome da chave lida no Flask em request.args.get('idade') -->
+      <!-- required: impede envio vazio no navegador -->
+      <button type="submit">Enviar</button>
+      <!-- submit envia o formulário -->
+    </form>
+
+  </body>
+</html>

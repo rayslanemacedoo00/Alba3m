@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Questões Cadastradas</title>
+</head>
+<body>
+  <h2>Lista de questões recebidas:</h2>
+  <ol>
+    {% for q in questoes %}
+      <li>{{ q }}</li>
+      <!-- Mostra cada questão enviada no formulário -->
+    {% endfor %}
+  </ol>
+</body>
+</html>
